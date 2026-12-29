@@ -1,0 +1,34 @@
+RECEITAS DE BOLOS - pôr no GitHub e instalar
+
+São precisos dois repositórios:
+  receitas-bolos   PÚBLICO   a aplicação (não tem as vossas receitas)
+  receitas-dados   PRIVADO   as vossas receitas
+
+1. PUBLICAR A APLICAÇÃO
+   - https://github.com/new  ->  nome "receitas-bolos", Public, Create repository
+   - "uploading an existing file"  ->  arrasta tudo o que está na pasta "GitHub Receitas", incluindo a pasta "fotos"  ->  Commit changes
+   - Settings > Pages > Branch: main, / (root) > Save
+   - Passado um ou dois minutos abre em  https://O-TEU-UTILIZADOR.github.io/receitas-bolos/
+
+2. CRIAR O SÍTIO DAS RECEITAS
+   - https://github.com/new  ->  nome "receitas-dados", PRIVATE, Create repository
+   - https://github.com/settings/personal-access-tokens/new
+       Repository access: Only select repositories > receitas-dados
+       Permissions: Contents > Read and write
+       Generate token, e copia a chave (só aparece uma vez)
+   - A chave tem prazo. Quando acabar, a aplicação avisa: cria outra, e em Definições
+     faz Desligar e Ligar com a nova.
+
+3. INSTALAR EM CADA APARELHO
+   - PC: usa "Receitas de Bolos.exe" (na pasta HA_App do Ambiente de Trabalho), ou instala a partir do Edge/Chrome.
+     Escolhe só um dos dois: cada um guarda as receitas no seu sítio até ligares ambos ao GitHub
+   - Android (Chrome): menu > Instalar aplicação
+   - iPhone (Safari): Partilhar > Adicionar ao ecrã principal
+   - Dentro da aplicação já instalada: Definições > Repositório (utilizador/receitas-dados) e Chave > Ligar
+
+FOTOGRAFIAS
+   As da coleção são ilustrativas e vêm do Wikimedia Commons. Autor e licença aparecem por baixo de cada uma e em fotos.js.
+
+ATUALIZAR A APLICAÇÃO
+   Envia os ficheiros novos para o repositório receitas-bolos. As receitas não são afetadas.
+   O .exe não se atualiza sozinho: gera-o de novo com  py ReceitasBolosPC\build.py

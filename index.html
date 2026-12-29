@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Receitas de Bolos</title>
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Receitas">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#/"><img src="icon-192.png" alt="" width="34" height="34">Receitas de Bolos</a>
+  <a class="voltar" id="voltar" href="#/" hidden></a>
+  <span id="titulo" aria-hidden="true"></span>
+  <nav id="nav" aria-label="Principal">
+    <div class="sep"><a href="#/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1ZM19 4h-5a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1Z"/></svg><span>Receitas</span></a>
+    <a href="#/colecao"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M6.500 6h11M9 3h6"/></svg><span>Coleção</span></a>
+    <a href="#/definicoes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg><span>Definições</span></a></div>
+    <a class="nova" href="#/nova"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Nova<i> receita</i></span></a>
+  </nav>
+  <a class="estado" id="estado" href="#/definicoes"></a>
+</header>
+<main id="app"></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="maquinas.js"></script>
+<script src="ingredientes.js"></script>
+<script src="dados.js"></script>
+<script src="colecao.js"></script>
+<script src="fotos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
